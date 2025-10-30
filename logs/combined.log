@@ -1,0 +1,289 @@
+💡 [01.19.32] info: 🚀 Memulai inisialisasi bot...
+💡 [01.19.32] info: 🗃️ Berhasil terhubung ke database PostgreSQL
+💡 [01.19.32] info: 🗃️ Menjalankan migrasi database...
+❌ [01.19.33] error: ❌ Gagal menjalankan migrasi: column "telegram_id" referenced in foreign key constraint does not exist
+💡 [01.21.40] info: 🚀 Memulai inisialisasi bot...
+💡 [01.21.41] info: 🗃️ Berhasil terhubung ke database PostgreSQL
+💡 [01.21.41] info: 🗃️ Menjalankan migrasi database...
+❌ [01.21.41] error: ❌ Gagal menjalankan migrasi: column "telegram_id" referenced in foreign key constraint does not exist
+💡 [01.25.14] info: 🚀 Memulai inisialisasi bot...
+💡 [01.25.14] info: 🗃️ Berhasil terhubung ke database PostgreSQL
+💡 [01.25.14] info: 🗃️ Menjalankan migrasi database...
+❌ [01.25.14] error: ❌ Gagal menjalankan migrasi: column "telegram_id" referenced in foreign key constraint does not exist
+💡 [01.32.39] info: 🚀 Memulai inisialisasi bot...
+⚠️ [01.32.39] warn: 🗃️ Database "telegram_bot" tidak ditemukan, mencoba membuat...
+💡 [01.32.39] info: 🗃️ Database "telegram_bot" berhasil dibuat
+💡 [01.32.39] info: 🗃️ Menjalankan migrasi database...
+💡 [01.42.18] info: 🚀 Memulai inisialisasi bot...
+💡 [01.42.18] info: 🗃️ Berhasil terhubung ke database PostgreSQL
+💡 [01.42.18] info: 🗃️ Menjalankan migrasi database...
+💡 [01.42.18] info: ✅ Semua migrasi berhasil dijalankan
+💡 [01.42.18] info: 📊 Database berhasil terhubung
+💡 [01.42.18] info: 🔄 Middleware berhasil diterapkan
+💡 [01.42.18] info: 🧩 Memuat fitur dinamis dari database...
+💡 [01.42.18] info: 🧩 Tidak ada fitur dinamis yang perlu dimuat
+💡 [01.42.18] info: 🧩 Fitur dinamis berhasil dimuat
+💡 [01.42.18] info: ✅ Handler pesan berhasil didaftarkan
+💡 [01.42.18] info: 📝 Handler berhasil terdaftar
+💡 [01.42.18] info: 🔶 Callback handler "/^(add_feature_menu|add_feature_type:(\w+)|add_feature:(\w+):(.+)|list_features|list_features_page:(\d+)|feature_detail:(\d+)|feature_toggle:(\d+)|feature_delete:(\d+)|feature_detail_prompt)$/" berhasil dimuat
+💡 [01.42.18] info: 🔶 Callback handler "/^(start|help|profile|stats|settings|admin_panel|back|cancel)$/" berhasil dimuat
+💡 [01.42.18] info: ✅ Handler callback berhasil didaftarkan
+💡 [01.42.18] info: 🔷 Perintah "addfeature" berhasil dimuat
+💡 [01.42.18] info: 🔷 Perintah "listfeatures" berhasil dimuat
+⚠️ [01.42.18] warn: ⚠️ File /data/data/com.termux/files/home/new1/commands/index.js bukan perintah valid
+💡 [01.42.18] info: 🔷 Perintah "help" berhasil dimuat
+💡 [01.42.18] info: 🔷 Perintah "start" berhasil dimuat
+💡 [01.42.18] info: ✅ Handler perintah berhasil didaftarkan
+💡 [01.42.20] info: 🎉 Bot telah aktif dan siap digunakan!
+💡 [01.46.03] info: 🚀 Memulai inisialisasi bot...
+💡 [01.47.16] info: 🚀 Memulai inisialisasi bot...
+💡 [01.47.16] info: 🗃️ Berhasil terhubung ke database PostgreSQL
+💡 [01.47.16] info: 🗃️ Menjalankan migrasi database...
+💡 [01.47.16] info: ✅ Semua migrasi berhasil dijalankan
+💡 [01.47.16] info: 📊 Database berhasil terhubung
+💡 [01.47.16] info: 🔄 Middleware berhasil diterapkan
+💡 [01.47.16] info: 🧩 Memuat fitur dinamis dari database...
+💡 [01.47.16] info: 🧩 Tidak ada fitur dinamis yang perlu dimuat
+💡 [01.47.16] info: 🧩 Fitur dinamis berhasil dimuat
+💡 [01.47.16] info: ✅ Handler pesan berhasil didaftarkan
+💡 [01.47.16] info: 📝 Handler berhasil terdaftar
+💡 [01.47.16] info: 🔶 Callback handler "/^(add_feature_menu|add_feature_type:(\w+)|add_feature:(\w+):(.+)|list_features|list_features_page:(\d+)|feature_detail:(\d+)|feature_toggle:(\d+)|feature_delete:(\d+)|feature_detail_prompt)$/" berhasil dimuat
+💡 [01.47.16] info: 🔶 Callback handler "/^(start|help|profile|stats|settings|admin_panel|back|cancel)$/" berhasil dimuat
+💡 [01.47.16] info: ✅ Handler callback berhasil didaftarkan
+💡 [01.47.16] info: 🔷 Perintah "addfeature" berhasil dimuat
+💡 [01.47.16] info: 🔷 Perintah "listfeatures" berhasil dimuat
+⚠️ [01.47.16] warn: ⚠️ File /data/data/com.termux/files/home/new1/commands/index.js bukan perintah valid
+💡 [01.47.16] info: 🔷 Perintah "help" berhasil dimuat
+💡 [01.47.16] info: 🔷 Perintah "start" berhasil dimuat
+💡 [01.47.16] info: ✅ Handler perintah berhasil didaftarkan
+💡 [01.47.17] info: 🎉 Bot telah aktif dan siap digunakan!
+💡 [01.48.28] info: 🚀 Memulai inisialisasi bot...
+💡 [01.48.29] info: 🗃️ Berhasil terhubung ke database PostgreSQL
+💡 [01.48.29] info: 🗃️ Menjalankan migrasi database...
+💡 [01.48.29] info: ✅ Semua migrasi berhasil dijalankan
+💡 [01.48.29] info: 📊 Database berhasil terhubung
+💡 [01.48.29] info: 🔄 Middleware berhasil diterapkan
+💡 [01.48.29] info: 🧩 Memuat fitur dinamis dari database...
+💡 [01.48.29] info: 🧩 Tidak ada fitur dinamis yang perlu dimuat
+💡 [01.48.29] info: 🧩 Fitur dinamis berhasil dimuat
+💡 [01.48.29] info: ✅ Handler pesan berhasil didaftarkan
+💡 [01.48.29] info: 📝 Handler berhasil terdaftar
+💡 [01.48.29] info: 🔶 Callback handler "/^(add_feature_menu|add_feature_type:(\w+)|add_feature:(\w+):(.+)|list_features|list_features_page:(\d+)|feature_detail:(\d+)|feature_toggle:(\d+)|feature_delete:(\d+)|feature_detail_prompt)$/" berhasil dimuat
+💡 [01.48.29] info: 🔶 Callback handler "/^(start|help|profile|stats|settings|admin_panel|back|cancel)$/" berhasil dimuat
+💡 [01.48.29] info: ✅ Handler callback berhasil didaftarkan
+💡 [01.48.29] info: 🔷 Perintah "addfeature" berhasil dimuat
+💡 [01.48.29] info: 🔷 Perintah "listfeatures" berhasil dimuat
+⚠️ [01.48.29] warn: ⚠️ File /data/data/com.termux/files/home/new1/commands/index.js bukan perintah valid
+💡 [01.48.29] info: 🔷 Perintah "help" berhasil dimuat
+💡 [01.48.29] info: 🔷 Perintah "start" berhasil dimuat
+💡 [01.48.29] info: ✅ Handler perintah berhasil didaftarkan
+💡 [01.48.30] info: 🎉 Bot telah aktif dan siap digunakan!
+💡 [01.48.30] info: 💬 Pesan dari richiezsh (7997048346): /start
+💡 [01.48.30] info: 🔷 @richiezsh menggunakan perintah /start
+💡 [01.48.47] info: 🔘 Callback dari richiezsh (7997048346): admin_panel
+💡 [01.48.47] info: 🔶 Callback query diterima: admin_panel
+💡 [01.49.05] info: 🔘 Callback dari richiezsh (7997048346): list_features
+💡 [01.49.05] info: 🔶 Callback query diterima: list_features
+💡 [01.49.07] info: 🔘 Callback dari richiezsh (7997048346): admin_panel
+💡 [01.49.07] info: 🔶 Callback query diterima: admin_panel
+💡 [01.49.10] info: 🔘 Callback dari richiezsh (7997048346): start
+💡 [01.49.10] info: 🔶 Callback query diterima: start
+💡 [01.49.11] info: 🔘 Callback dari richiezsh (7997048346): settings
+💡 [01.49.11] info: 🔶 Callback query diterima: settings
+💡 [01.49.14] info: 🔘 Callback dari richiezsh (7997048346): settings_notifications
+💡 [01.49.14] info: 🔶 Callback query diterima: settings_notifications
+⚠️ [01.49.14] warn: ⚠️ Tidak ada handler untuk callback: settings_notifications
+💡 [01.49.23] info: 🔘 Callback dari richiezsh (7997048346): settings_language
+💡 [01.49.23] info: 🔶 Callback query diterima: settings_language
+⚠️ [01.49.23] warn: ⚠️ Tidak ada handler untuk callback: settings_language
+💡 [01.49.24] info: 🔘 Callback dari richiezsh (7997048346): start
+💡 [01.49.24] info: 🔶 Callback query diterima: start
+💡 [01.49.27] info: 🔘 Callback dari richiezsh (7997048346): help
+💡 [01.49.27] info: 🔶 Callback query diterima: help
+💡 [01.49.32] info: 🔘 Callback dari richiezsh (7997048346): start
+💡 [01.49.32] info: 🔶 Callback query diterima: start
+💡 [01.49.34] info: 🔘 Callback dari richiezsh (7997048346): profile
+💡 [01.49.34] info: 🔶 Callback query diterima: profile
+💡 [01.49.37] info: 🔘 Callback dari richiezsh (7997048346): start
+💡 [01.49.37] info: 🔶 Callback query diterima: start
+💡 [01.49.39] info: 🔘 Callback dari richiezsh (7997048346): stats
+💡 [01.49.39] info: 🔶 Callback query diterima: stats
+💡 [01.49.44] info: 🔘 Callback dari richiezsh (7997048346): start
+💡 [01.49.44] info: 🔶 Callback query diterima: start
+💡 [01.49.47] info: 🔘 Callback dari richiezsh (7997048346): admin_panel
+💡 [01.49.47] info: 🔶 Callback query diterima: admin_panel
+💡 [01.49.49] info: 🔘 Callback dari richiezsh (7997048346): manage_users
+💡 [01.49.49] info: 🔶 Callback query diterima: manage_users
+⚠️ [01.49.49] warn: ⚠️ Tidak ada handler untuk callback: manage_users
+💡 [01.49.54] info: 🔘 Callback dari richiezsh (7997048346): list_features
+💡 [01.49.54] info: 🔶 Callback query diterima: list_features
+💡 [01.49.55] info: 🔘 Callback dari richiezsh (7997048346): admin_panel
+💡 [01.49.55] info: 🔶 Callback query diterima: admin_panel
+💡 [01.49.57] info: 🔘 Callback dari richiezsh (7997048346): admin_stats
+💡 [01.49.57] info: 🔶 Callback query diterima: admin_stats
+⚠️ [01.49.57] warn: ⚠️ Tidak ada handler untuk callback: admin_stats
+💡 [01.49.59] info: 🔘 Callback dari richiezsh (7997048346): admin_config
+💡 [01.49.59] info: 🔶 Callback query diterima: admin_config
+⚠️ [01.49.59] warn: ⚠️ Tidak ada handler untuk callback: admin_config
+💡 [01.50.02] info: 🔘 Callback dari richiezsh (7997048346): add_feature_menu
+💡 [01.50.02] info: 🔶 Callback query diterima: add_feature_menu
+💡 [01.51.11] info: 🔘 Callback dari richiezsh (7997048346): add_feature_type:command
+💡 [01.51.11] info: 🔶 Callback query diterima: add_feature_type:command
+💡 [01.52.11] info: 💬 Pesan dari richiezsh (7997048346): module.exports = {
+  name: 'ping',
+  description: 'Cek respon bot (latency test)',
+  adminOnly: false, // boleh dipakai semua user
+
+  async execute(bot, msg, args) {
+    const start = Date.now();
+    const sent = await bot.sendMessage(msg.chat.id, '🏓 Pong!');
+    const end = Date.now();
+    const latency = end - start;
+
+    await bot.editMessageText(🏓 Pong! (Respon: ${latency} ms), {
+      chat_id: sent.chat.id,
+      message_id: sent.message_id
+    });
+  }
+};
+💡 [01.52.11] info: 👤 Pesan dari @richiezsh: module.exports = {
+  name: 'pi...
+❌ [01.52.12] error: ❌ Gagal update data user: connect ECONNREFUSED 127.0.0.1:5432
+💡 [01.54.09] info: 💬 Pesan dari richiezsh (7997048346): [non-text message]
+💡 [01.54.09] info: 👤 👑 File diterima dari richiezsh: ping.js
+❌ [01.54.09] error: ❌ Gagal menangani file admin: ETELEGRAM: 400 Bad Request: BUTTON_DATA_INVALID
+💡 [01.55.47] info: 💬 Pesan dari richiezsh (7997048346): module.exports = {
+  name: 'ping',
+  description: 'Cek respon bot (latency test)',
+  adminOnly: false, // boleh dipakai semua user
+
+  async execute(bot, msg, args) {
+    const start = Date.now();
+    const sent = await bot.sendMessage(msg.chat.id, '🏓 Pong!');
+    const end = Date.now();
+    const latency = end - start;
+
+    await bot.editMessageText(🏓 Pong! (Respon: ${latency} ms), {
+      chat_id: sent.chat.id,
+      message_id: sent.message_id
+    });
+  }
+};
+💡 [01.55.47] info: 👤 Pesan dari @richiezsh: module.exports = {
+  name: 'pi...
+💡 [01.56.11] info: 🚀 Memulai inisialisasi bot...
+💡 [01.56.11] info: 🗃️ Berhasil terhubung ke database PostgreSQL
+💡 [01.56.11] info: 🗃️ Menjalankan migrasi database...
+💡 [01.56.11] info: ✅ Semua migrasi berhasil dijalankan
+💡 [01.56.11] info: 📊 Database berhasil terhubung
+💡 [01.56.11] info: 🔄 Middleware berhasil diterapkan
+💡 [01.56.11] info: 🧩 Memuat fitur dinamis dari database...
+💡 [01.56.11] info: 🧩 Tidak ada fitur dinamis yang perlu dimuat
+💡 [01.56.11] info: 🧩 Fitur dinamis berhasil dimuat
+💡 [01.56.11] info: ✅ Handler pesan berhasil didaftarkan
+💡 [01.56.11] info: 📝 Handler berhasil terdaftar
+💡 [01.56.11] info: 🔶 Callback handler "/^(add_feature_menu|add_feature_type:(\w+)|add_feature:(\w+):(.+)|list_features|list_features_page:(\d+)|feature_detail:(\d+)|feature_toggle:(\d+)|feature_delete:(\d+)|feature_detail_prompt)$/" berhasil dimuat
+💡 [01.56.11] info: 🔶 Callback handler "/^(start|help|profile|stats|settings|admin_panel|back|cancel)$/" berhasil dimuat
+💡 [01.56.11] info: ✅ Handler callback berhasil didaftarkan
+💡 [01.56.11] info: 🔷 Perintah "addfeature" berhasil dimuat
+💡 [01.56.11] info: 🔷 Perintah "listfeatures" berhasil dimuat
+⚠️ [01.56.11] warn: ⚠️ File /data/data/com.termux/files/home/new1/commands/index.js bukan perintah valid
+💡 [01.56.11] info: 🔷 Perintah "help" berhasil dimuat
+💡 [01.56.11] info: 🔷 Perintah "start" berhasil dimuat
+💡 [01.56.11] info: ✅ Handler perintah berhasil didaftarkan
+💡 [01.56.12] info: 🎉 Bot telah aktif dan siap digunakan!
+💡 [01.56.24] info: 💬 Pesan dari richiezsh (7997048346): /start
+💡 [01.56.24] info: 🔷 @richiezsh menggunakan perintah /start
+💡 [01.56.29] info: 🔘 Callback dari richiezsh (7997048346): admin_panel
+💡 [01.56.29] info: 🔶 Callback query diterima: admin_panel
+💡 [01.56.34] info: 🔘 Callback dari richiezsh (7997048346): add_feature_menu
+💡 [01.56.34] info: 🔶 Callback query diterima: add_feature_menu
+💡 [01.56.39] info: 🔘 Callback dari richiezsh (7997048346): add_feature_type:command
+💡 [01.56.39] info: 🔶 Callback query diterima: add_feature_type:command
+💡 [01.56.43] info: 💬 Pesan dari richiezsh (7997048346): module.exports = {
+  name: 'ping',
+  description: 'Cek respon bot (latency test)',
+  adminOnly: false, // boleh dipakai semua user
+
+  async execute(bot, msg, args) {
+    const start = Date.now();
+    const sent = await bot.sendMessage(msg.chat.id, '🏓 Pong!');
+    const end = Date.now();
+    const latency = end - start;
+
+    await bot.editMessageText(🏓 Pong! (Respon: ${latency} ms), {
+      chat_id: sent.chat.id,
+      message_id: sent.message_id
+    });
+  }
+};
+💡 [01.56.43] info: 👤 Pesan dari @richiezsh: module.exports = {
+  name: 'pi...
+💡 [01.56.56] info: 🔘 Callback dari richiezsh (7997048346): add_feature_menu
+💡 [01.56.56] info: 🔶 Callback query diterima: add_feature_menu
+💡 [01.57.00] info: 🔘 Callback dari richiezsh (7997048346): add_feature_type:service
+💡 [01.57.00] info: 🔶 Callback query diterima: add_feature_type:service
+💡 [01.57.22] info: 💬 Pesan dari richiezsh (7997048346): module.exports = {
+  name: 'ping',
+  description: 'Cek respon bot (latency test)',
+  adminOnly: false, // boleh dipakai semua user
+
+  async execute(bot, msg, args) {
+    const start = Date.now();
+    const sent = await bot.sendMessage(msg.chat.id, '🏓 Pong!');
+    const end = Date.now();
+    const latency = end - start;
+
+    await bot.editMessageText(🏓 Pong! (Respon: ${latency} ms), {
+      chat_id: sent.chat.id,
+      message_id: sent.message_id
+    });
+  }
+};
+💡 [01.57.22] info: 👤 Pesan dari @richiezsh: module.exports = {
+  name: 'pi...
+💡 [01.57.27] info: 💬 Pesan dari richiezsh (7997048346): /start
+💡 [01.57.27] info: 🔷 @richiezsh menggunakan perintah /start
+💡 [01.57.29] info: 🔘 Callback dari richiezsh (7997048346): admin_panel
+💡 [01.57.29] info: 🔶 Callback query diterima: admin_panel
+💡 [01.57.30] info: 🔘 Callback dari richiezsh (7997048346): list_features
+💡 [01.57.30] info: 🔶 Callback query diterima: list_features
+💡 [01.57.32] info: 🔘 Callback dari richiezsh (7997048346): add_feature_menu
+💡 [01.57.32] info: 🔶 Callback query diterima: add_feature_menu
+💡 [01.57.36] info: 🔘 Callback dari richiezsh (7997048346): add_feature_type:command
+💡 [01.57.36] info: 🔶 Callback query diterima: add_feature_type:command
+💡 [01.58.40] info: 💬 Pesan dari richiezsh (7997048346): module.exports = {
+  name: 'ping',
+  description: 'Cek respon bot (latency test)',
+  adminOnly: false, // opsional, semua user bisa pakai
+
+  async execute(bot, msg, args) {
+    try {
+      // Catat waktu sebelum kirim pesan
+      const start = Date.now();
+      const sent = await bot.sendMessage(msg.chat.id, '🏓 Pong...');
+      const latency = Date.now() - start;
+
+      // Edit pesan biar tampil hasilnya
+      await bot.editMessageText(🏓 Pong! (Respon: ${latency} ms), {
+        chat_id: sent.chat.id,
+        message_id: sent.message_id
+      });
+    } catch (err) {
+      console.error('❌ Error di command ping:', err.message);
+      await bot.sendMessage(msg.chat.id, '⚠️ Terjadi kesalahan saat menjalankan perintah.');
+    }
+  }
+};
+💡 [01.58.40] info: 👤 Pesan dari @richiezsh: module.exports = {
+  name: 'pi...
+💡 [02.00.32] info: 💬 Pesan dari richiezsh (7997048346): /start
+💡 [02.00.32] info: 🔷 @richiezsh menggunakan perintah /start
+💡 [02.00.35] info: 🔘 Callback dari richiezsh (7997048346): admin_panel
+💡 [02.00.35] info: 🔶 Callback query diterima: admin_panel
+💡 [02.00.37] info: 🔘 Callback dari richiezsh (7997048346): admin_config
+💡 [02.00.37] info: 🔶 Callback query diterima: admin_config
+⚠️ [02.00.37] warn: ⚠️ Tidak ada handler untuk callback: admin_config
+💡 [02.00.40] info: 🔘 Callback dari richiezsh (7997048346): restart_bot
+💡 [02.00.40] info: 🔶 Callback query diterima: restart_bot
+⚠️ [02.00.40] warn: ⚠️ Tidak ada handler untuk callback: restart_bot

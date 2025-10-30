@@ -1,0 +1,7 @@
+❌ [01.19.33] error: ❌ Gagal menjalankan migrasi: column "telegram_id" referenced in foreign key constraint does not exist
+❌ [01.21.41] error: ❌ Gagal menjalankan migrasi: column "telegram_id" referenced in foreign key constraint does not exist
+❌ [01.25.14] error: ❌ Gagal menjalankan migrasi: column "telegram_id" referenced in foreign key constraint does not exist
+❌ [01.32.39] error: ❌ Gagal menjalankan migrasi: Connection pool of the database object has been destroyed.
+❌ [01.46.03] error: ❌ Gagal terhubung ke database: Gagal memulai PostgreSQL. Pastikan PostgreSQL terinstal di Termux Anda.
+❌ [01.52.12] error: ❌ Gagal update data user: connect ECONNREFUSED 127.0.0.1:5432
+❌ [01.54.09] error: ❌ Gagal menangani file admin: ETELEGRAM: 400 Bad Request: BUTTON_DATA_INVALID
